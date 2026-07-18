@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Configuration status="WARN">
+
+    <!-- Log Folder -->
+    <Properties>
+        <Property name="basePath">./logs</Property>
+    </Properties>
+
+    <Appenders>
+
+        <!-- Console Output -->
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout
+                pattern="%d{HH:mm:ss.SSS} [%t] %-5level %logger{36} - %msg%n"/>
+        </Console>
+
+        <!-- Automation Log File -->
+        <RollingFile
+            name="AutomationFile"
+            fileName="${basePath}/automation.log"
+            filePattern="${basePath}/automation-%d{yyyy-MM-dd}-%i.log">
+
+            <PatternLayout
+                pattern="%d{yyyy-MM-dd HH:mm:ss.SSS} [%t] %-5level %logger{36} - %msg%n"/>
+
+            <Policies>
+                <SizeBasedTriggeringPolicy size="5 MB"/>
+            </Policies>
+
+            <DefaultRolloverStrategy max="5"/>
+        </RollingFile>
+
+        <!-- Debug Log -->
+        <RollingFile
+            name="DebugFile"
+            fileName="${basePath}/debug.log"
+            filePattern="${basePath}/debug-%d{yyyy-MM-dd}-%i.log">
+
+            <PatternLayout
+                pattern="%d{yyyy-MM-dd HH:mm:ss.SSS} [%t] %-5level %logger{36} - %msg%n"/>
+
+            <Policies>
+                <SizeBasedTriggeringPolicy size="5 MB"/>
+            </Policies>
+
+            <DefaultRolloverStrategy max="3"/>
+        </RollingFile>
+
+    </Appenders>
+
+    <Loggers>
+
+        <!-- Root Logger -->
+        <Root level="INFO">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="AutomationFile"/>
+        </Root>
+
+        <!-- Package Logger -->
+        <Logger name="pageObjects" level="DEBUG" additivity="false">
+            <AppenderRef ref="DebugFile"/>
+            <AppenderRef ref="Console"/>
+        </Logger>
+
+        <Logger name="testCases" level="DEBUG" additivity="false">
+            <AppenderRef ref="DebugFile"/>
+            <AppenderRef ref="Console"/>
+        </Logger>
+
+        <Logger name="utilities" level="DEBUG" additivity="false">
+            <AppenderRef ref="DebugFile"/>
+            <AppenderRef ref="Console"/>
+        </Logger>
+
+    </Loggers>
+
+</Configuration>

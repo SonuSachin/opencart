@@ -2,20 +2,20 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-07-15T01:18:29 IST" name="Default suite" finished-at="2026-07-15T01:21:14 IST" duration-ms="164903">
+  <suite started-at="2026-07-18T22:20:19 IST" name="Default suite" finished-at="2026-07-18T22:22:47 IST" duration-ms="148106">
     <groups>
     </groups>
-    <test started-at="2026-07-15T01:18:29 IST" name="Default test" finished-at="2026-07-15T01:21:14 IST" duration-ms="164903">
+    <test started-at="2026-07-18T22:20:19 IST" name="Default test" finished-at="2026-07-18T22:22:47 IST" duration-ms="148106">
       <class name="testCases.TC001_AccountRegistrationTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.TC001_AccountRegistrationTest@3fc2959f]" started-at="2026-07-15T01:18:29 IST" name="setup" finished-at="2026-07-15T01:20:36 IST" duration-ms="126965" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.TC001_AccountRegistrationTest@3fc2959f]" started-at="2026-07-18T22:20:19 IST" name="setup" finished-at="2026-07-18T22:22:36 IST" duration-ms="137330" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="verifyAccountRegistration()[pri:0, instance:testCases.TC001_AccountRegistrationTest@3fc2959f]" started-at="2026-07-15T01:20:37 IST" name="verifyAccountRegistration" finished-at="2026-07-15T01:21:10 IST" duration-ms="33633" status="PASS">
+        <test-method signature="verifyAccountRegistration()[pri:0, instance:testCases.TC001_AccountRegistrationTest@3fc2959f]" started-at="2026-07-18T22:22:37 IST" name="verifyAccountRegistration" finished-at="2026-07-18T22:22:45 IST" duration-ms="8146" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyAccountRegistration -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC001_AccountRegistrationTest@3fc2959f]" started-at="2026-07-15T01:21:10 IST" name="tearDown" finished-at="2026-07-15T01:21:14 IST" duration-ms="3438" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC001_AccountRegistrationTest@3fc2959f]" started-at="2026-07-18T22:22:45 IST" name="tearDown" finished-at="2026-07-18T22:22:47 IST" duration-ms="1714" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->

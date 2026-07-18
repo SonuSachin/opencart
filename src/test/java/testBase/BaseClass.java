@@ -3,6 +3,8 @@ package testBase;
 import java.time.Duration;
 
 import org.apache.commons.lang3.RandomStringUtils;
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.testng.annotations.AfterClass;
@@ -13,8 +15,16 @@ public class BaseClass {
     // WebDriver declaration
     protected WebDriver driver;
 
+    // Logger declaration
+    public static Logger logger;
+
     @BeforeClass
     public void setup() {
+
+        // Initialize logger
+        logger = LogManager.getLogger(this.getClass());
+
+        logger.info("******** Browser Started ********");
 
         // Launch Chrome browser
         driver = new ChromeDriver();
@@ -36,6 +46,8 @@ public class BaseClass {
     public void tearDown() {
 
         driver.quit();
+        logger.info("Browser Closed Successfully");
+        logger.info("*************** Test Execution Finished ***************");
     }
 
     // Generate random alphabetic string

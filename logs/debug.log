@@ -1,0 +1,3 @@
+2026-07-18 22:20:26.172 [main] INFO  testCases.TC001_AccountRegistrationTest - ******** Browser Started ********
+2026-07-18 22:22:47.418 [main] INFO  testCases.TC001_AccountRegistrationTest - Browser Closed Successfully
+2026-07-18 22:22:47.420 [main] INFO  testCases.TC001_AccountRegistrationTest - *************** Test Execution Finished ***************
